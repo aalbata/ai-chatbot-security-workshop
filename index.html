@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breaking and Defending AI Chatbots | Workshop</title>
+<meta name="description" content="Interactive 90-minute workshop on how AI chatbots work, how they fail, and how to defend them. Educational simulation that runs entirely in the browser.">
+<meta name="author" content="Ali Al Bataineh">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/print.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <button type="button" id="menuBtn" aria-label="Open or close the list of sections">Menu</button>
+  <a class="brand" href="#home">Breaking and Defending AI Chatbots</a>
+  <div class="progress-wrap" title="Activities completed">
+    <div class="progress-bar" id="progressBar" role="progressbar" aria-label="Activities completed" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0"><span id="progressFill"></span></div>
+    <span id="progressText" class="hide-sm">0 of 8 activities</span>
+  </div>
+  <div id="topControls" class="top-controls">
+    <button type="button" id="themeBtn">Dark theme</button>
+    <button type="button" id="presentBtn" aria-pressed="false">Present</button>
+  </div>
+</header>
+<div class="app">
+  <nav id="side" class="side" aria-label="Workshop sections"><div id="sideControls"></div><div id="sideLinks"></div></nav>
+  <main id="main" tabindex="-1">
+    <noscript><h1>Breaking and Defending AI Chatbots</h1><p>This workshop is interactive and needs JavaScript. Please enable JavaScript in your browser and reload the page.</p></noscript>
+  </main>
+</div>
+<div class="present-bar" role="group" aria-label="Presentation controls">
+  <button type="button" id="presentPrev">Previous</button>
+  <span class="where" id="presentWhere"></span>
+  <button type="button" id="presentExit">Exit (Esc)</button>
+  <button type="button" class="primary" id="presentNext">Next</button>
+</div>
+<script src="js/progress.js"></script>
+<script src="js/chatbot-simulator.js"></script>
+<script src="js/defenses.js"></script>
+<script src="data/workshop-content.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/activities.js"></script>
+<script src="js/activities-attacks.js"></script>
+<script src="js/defense-lab.js"></script>
+<script src="js/assessment.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/app.js"></script>
+<script>WS.start();</script>
+</body>
+</html>
